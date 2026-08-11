@@ -1,0 +1,14 @@
+{
+  "name": "함수 그래프 실험실",
+  "short_name": "그래프 실험실",
+  "description": "함수 그래프 실험실",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#171717",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
